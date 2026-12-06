@@ -4,7 +4,7 @@ go 1.26.0
 
 toolchain go1.27.4
 
-require github.com/tmc/langchaingo v0.1.15
+require github.com/tmc/langchaingo v0.1.16
 
 require (
 	github.com/Masterminds/semver v1.5.0 // indirect
@@ -17,7 +17,5 @@ require (
 	github.com/oklog/ulid v1.3.1 // indirect
 	github.com/pgvector/pgvector-go v0.4.1 // indirect
 	github.com/pkoukk/tiktoken-go v0.1.8 // indirect
-	golang.org/x/crypto v0.60.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 )
