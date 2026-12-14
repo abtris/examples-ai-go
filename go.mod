@@ -4,7 +4,7 @@ go 1.26.0
 
 toolchain go1.27.5
 
-require github.com/tmc/langchaingo v0.1.17
+require github.com/tmc/langchaingo v0.1.18
 
 require (
 	github.com/Masterminds/semver v1.5.0 // indirect
