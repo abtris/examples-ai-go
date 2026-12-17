@@ -34,7 +34,7 @@ services:
     networks:
       - net
   es:
-    image: elasticsearch:9.5.7@sha256:6a49bc82dbe14b1619032578b0769e0ae56f0ddec5e4fe9e3eea1bf468e22500
+    image: elasticsearch:9.6.0@sha256:97bdf1be3e55c856549d281e53970879570476e111c6bc2dd07558d47c060c46
     volumes:
       - esdata01:/usr/share/elasticsearch/data
     ports:
