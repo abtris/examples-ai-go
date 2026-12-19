@@ -1,4 +1,4 @@
-FROM postgres:18@sha256:d1c808ec33bc29f4c3cc461e6fb551b6c3573efa740e807b65834d349df1959d
+FROM postgres:19@sha256:20b384dbfbfa8097f8714aac02995252948d22b8592121637f3dac525d031752
 
 RUN apt-get update && \
     apt-get install -y --no-install-recommends postgresql-16-pgvector && \
